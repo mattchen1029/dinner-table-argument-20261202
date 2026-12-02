@@ -1,0 +1,1 @@
+{"description":"One sharp sentence arguing an unpopular food opinion, for make.fun's The Dinner Table Argument Line bounty.","engines":{"node":">=22"},"license":"MIT","name":"dinner-table-argument-20261202","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
